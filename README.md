@@ -1,4 +1,4 @@
-# Koiyuun Skills
+# Flutter Skills
 
 A collection of my Flutter skills for coding agents.
 
